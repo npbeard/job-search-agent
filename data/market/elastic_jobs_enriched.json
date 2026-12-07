@@ -149,29 +149,6 @@
   },
   {
     "company": "Elastic",
-    "title": "Principal Software Engineer (Networking) - Platform Infra ",
-    "location": "Remote - Spain",
-    "remote_type": "onsite",
-    "employment_type": "full-time",
-    "min_salary_eur": 145000,
-    "max_salary_eur": 190000,
-    "hours_risk": "high",
-    "required_years_experience": 9.0,
-    "level": "principal",
-    "skills": [
-      "Python",
-      "Java",
-      "AWS",
-      "Linux",
-      "Terraform",
-      "Kubernetes",
-      "Reliability"
-    ],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8125975&gh_jid=8125975",
-    "source": "greenhouse:elastic"
-  },
-  {
-    "company": "Elastic",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "location": "Remote - Spain",
     "remote_type": "onsite",
@@ -543,6 +520,32 @@
   },
   {
     "company": "Elastic",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "location": "Remote - Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": 100000,
+    "max_salary_eur": 135000,
+    "hours_risk": "medium",
+    "required_years_experience": 5.0,
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "AWS",
+      "Linux",
+      "SQL",
+      "ETL",
+      "ELT",
+      "Spark",
+      "dbt",
+      "Warehouse"
+    ],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
     "title": "Senior Software Engineer - Streams - Observability",
     "location": "Remote - Spain",
     "remote_type": "onsite",
@@ -706,6 +709,21 @@
       "Linux"
     ],
     "url": "https://jobs.elastic.co/jobs?gh_jid=8438072&gh_jid=8438072",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
+    "title": "Workplace Experience Manager",
+    "location": "Barcelona, Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": 100000,
+    "max_salary_eur": 135000,
+    "hours_risk": "medium",
+    "required_years_experience": 5.0,
+    "level": "senior",
+    "skills": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8435426&gh_jid=8435426",
     "source": "greenhouse:elastic"
   }
 ]
