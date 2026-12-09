@@ -317,7 +317,7 @@
   {
     "company": "Elastic",
     "title": "Senior Java Engineer - Security - Elasticsearch",
-    "location": "Spain",
+    "location": "Poland; Spain; United Kingdom",
     "remote_type": "onsite",
     "employment_type": "full-time",
     "min_salary_eur": null,
@@ -326,7 +326,7 @@
     "required_years_experience": null,
     "level": "unknown",
     "skills": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8355159&gh_jid=8355159",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8355157&gh_jid=8355157",
     "source": "greenhouse:elastic"
   },
   {
@@ -342,6 +342,21 @@
     "level": "unknown",
     "skills": [],
     "url": "https://jobs.elastic.co/jobs?gh_jid=8161821&gh_jid=8161821",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
+    "title": "Senior Product Designer - Search",
+    "location": "Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": null,
+    "max_salary_eur": null,
+    "hours_risk": "unknown",
+    "required_years_experience": null,
+    "level": "unknown",
+    "skills": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412108&gh_jid=8412108",
     "source": "greenhouse:elastic"
   },
   {
@@ -406,21 +421,6 @@
   },
   {
     "company": "Elastic",
-    "title": "Senior Software Engineer - Platform Billing Core",
-    "location": "Spain",
-    "remote_type": "onsite",
-    "employment_type": "full-time",
-    "min_salary_eur": null,
-    "max_salary_eur": null,
-    "hours_risk": "unknown",
-    "required_years_experience": null,
-    "level": "unknown",
-    "skills": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235",
-    "source": "greenhouse:elastic"
-  },
-  {
-    "company": "Elastic",
     "title": "Senior Software Engineer - Serverless - Platform Control Plane",
     "location": "Spain",
     "remote_type": "onsite",
@@ -462,21 +462,6 @@
     "level": "unknown",
     "skills": [],
     "url": "https://jobs.elastic.co/jobs?gh_jid=8229992&gh_jid=8229992",
-    "source": "greenhouse:elastic"
-  },
-  {
-    "company": "Elastic",
-    "title": "Senior Software Engineer (TypeScript, Node) - SSC",
-    "location": "Spain",
-    "remote_type": "onsite",
-    "employment_type": "full-time",
-    "min_salary_eur": null,
-    "max_salary_eur": null,
-    "hours_risk": "unknown",
-    "required_years_experience": null,
-    "level": "unknown",
-    "skills": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8372378&gh_jid=8372378",
     "source": "greenhouse:elastic"
   },
   {
@@ -557,7 +542,7 @@
   {
     "company": "Elastic",
     "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
-    "location": "Spain",
+    "location": "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
     "remote_type": "onsite",
     "employment_type": "full-time",
     "min_salary_eur": null,
@@ -566,7 +551,7 @@
     "required_years_experience": null,
     "level": "unknown",
     "skills": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8438072&gh_jid=8438072",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827",
     "source": "greenhouse:elastic"
   },
   {
