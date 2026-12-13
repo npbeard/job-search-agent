@@ -286,21 +286,6 @@
   },
   {
     "company": "Elastic",
-    "title": "Senior Engineering Manager - Agents and Context - Platform",
-    "location": "Spain",
-    "remote_type": "onsite",
-    "employment_type": "full-time",
-    "min_salary_eur": null,
-    "max_salary_eur": null,
-    "hours_risk": "unknown",
-    "required_years_experience": null,
-    "level": "unknown",
-    "skills": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195",
-    "source": "greenhouse:elastic"
-  },
-  {
-    "company": "Elastic",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "location": "Spain",
     "remote_type": "onsite",
