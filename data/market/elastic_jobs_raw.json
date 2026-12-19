@@ -1,6 +1,21 @@
 [
   {
     "company": "Elastic",
+    "title": "Backend Software Engineer - Response Ops (Application Experience)",
+    "location": "Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": null,
+    "max_salary_eur": null,
+    "hours_risk": "unknown",
+    "required_years_experience": null,
+    "level": "unknown",
+    "skills": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
     "title": "Customer Architect Observability ",
     "location": "Barcelona, Spain",
     "remote_type": "onsite",
@@ -481,6 +496,21 @@
   },
   {
     "company": "Elastic",
+    "title": "Senior Total Rewards Analyst",
+    "location": "Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": null,
+    "max_salary_eur": null,
+    "hours_risk": "unknown",
+    "required_years_experience": null,
+    "level": "unknown",
+    "skills": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8496979&gh_jid=8496979",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
     "title": "Site Reliability Engineer - Platform Reliability",
     "location": "Spain",
     "remote_type": "onsite",
@@ -522,6 +552,21 @@
     "level": "unknown",
     "skills": [],
     "url": "https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
+    "title": "Software Engineer II - Kibana Platform Security",
+    "location": "Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": null,
+    "max_salary_eur": null,
+    "hours_risk": "unknown",
+    "required_years_experience": null,
+    "level": "unknown",
+    "skills": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8493938&gh_jid=8493938",
     "source": "greenhouse:elastic"
   },
   {
