@@ -241,21 +241,6 @@
   },
   {
     "company": "Elastic",
-    "title": "Senior Engineering Manager - Platform Infrastructure",
-    "location": "Greece; Ireland; Israel; Poland; Portugal; Spain; United Kingdom",
-    "remote_type": "onsite",
-    "employment_type": "full-time",
-    "min_salary_eur": null,
-    "max_salary_eur": null,
-    "hours_risk": "unknown",
-    "required_years_experience": null,
-    "level": "unknown",
-    "skills": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086",
-    "source": "greenhouse:elastic"
-  },
-  {
-    "company": "Elastic",
     "title": "Senior Full Stack Engineer - Observability",
     "location": "Spain",
     "remote_type": "onsite",
@@ -327,6 +312,21 @@
     "level": "unknown",
     "skills": [],
     "url": "https://jobs.elastic.co/jobs?gh_jid=8161821&gh_jid=8161821",
+    "source": "greenhouse:elastic"
+  },
+  {
+    "company": "Elastic",
+    "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "location": "Spain",
+    "remote_type": "onsite",
+    "employment_type": "full-time",
+    "min_salary_eur": null,
+    "max_salary_eur": null,
+    "hours_risk": "unknown",
+    "required_years_experience": null,
+    "level": "unknown",
+    "skills": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430",
     "source": "greenhouse:elastic"
   },
   {
