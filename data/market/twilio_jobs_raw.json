@@ -1,6 +1,21 @@
 [
   {
     "company": "Twilio",
+    "title": "Digital Sales Representative",
+    "location": "Remote - UK, Spain, Ireland",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "min_salary_eur": null,
+    "max_salary_eur": null,
+    "hours_risk": "unknown",
+    "required_years_experience": null,
+    "level": "unknown",
+    "skills": [],
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8506509",
+    "source": "greenhouse:twilio"
+  },
+  {
+    "company": "Twilio",
     "title": "Strategic Account Executive 3 (Central EMEA)",
     "location": "Remote - UK, Spain, Ireland",
     "remote_type": "remote",
